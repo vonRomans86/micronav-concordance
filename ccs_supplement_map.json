@@ -1,0 +1,181 @@
+{
+ "_comment": "Critical Care Science submission: Tables 1S-8S in the Supplementary Material (journal limit: 10 tables, 20 pages; S24 and S25 are too long and go to the dataset), the rest as Tables D1-Dn of the Supplementary Dataset (Excel). Used by build_supplement.js (4th argument) and by the manuscript formatting script.",
+ "order": [
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9",
+  "S10",
+  "S11",
+  "S12",
+  "S13a",
+  "S13b",
+  "S13c",
+  "S14",
+  "S15",
+  "S16",
+  "S17",
+  "S18",
+  "S19",
+  "S20a",
+  "S20b",
+  "S20c",
+  "S21a",
+  "S21b",
+  "S21c",
+  "S22a",
+  "S22b",
+  "S23a",
+  "S23b",
+  "S23c",
+  "S24",
+  "S25",
+  "S26",
+  "S27a",
+  "S27b",
+  "S27c",
+  "S27d",
+  "S28",
+  "S29",
+  "S30a",
+  "S30b",
+  "S30c",
+  "S31a",
+  "S31b",
+  "S31c",
+  "S31d",
+  "S32a",
+  "S32b",
+  "S32c"
+ ],
+ "table": {
+  "S1": "1S",
+  "S2": "2S",
+  "S18": "3S",
+  "S26": "4S",
+  "S28": "5S",
+  "S30a": "6S",
+  "S30b": "7S",
+  "S32b": "8S"
+ },
+ "dataset": {
+  "S3": "D1",
+  "S4": "D2",
+  "S5": "D3",
+  "S6": "D4",
+  "S7": "D5",
+  "S8": "D6",
+  "S9": "D7",
+  "S10": "D8",
+  "S11": "D9",
+  "S12": "D10",
+  "S13a": "D11",
+  "S13b": "D12",
+  "S13c": "D13",
+  "S14": "D14",
+  "S15": "D15",
+  "S16": "D16",
+  "S17": "D17",
+  "S19": "D18",
+  "S20a": "D19",
+  "S20b": "D20",
+  "S20c": "D21",
+  "S21a": "D22",
+  "S21b": "D23",
+  "S21c": "D24",
+  "S22a": "D25",
+  "S22b": "D26",
+  "S23a": "D27",
+  "S23b": "D28",
+  "S23c": "D29",
+  "S24": "D30",
+  "S25": "D31",
+  "S27a": "D32",
+  "S27b": "D33",
+  "S27c": "D34",
+  "S27d": "D35",
+  "S29": "D36",
+  "S30c": "D37",
+  "S31a": "D38",
+  "S31b": "D39",
+  "S31c": "D40",
+  "S31d": "D41",
+  "S32a": "D42",
+  "S32c": "D43"
+ },
+ "groups": {
+  "S30": [
+   "S30a",
+   "S30b"
+  ],
+  "S32": [
+   "S32b"
+  ]
+ },
+ "title_fix": [
+  [
+   "BAL-referenced",
+   "Bronchoalveolar lavage-referenced"
+  ],
+  [
+   "BAL ",
+   "bronchoalveolar lavage "
+  ],
+  [
+   "cluster-bootstrap CIs",
+   "cluster-bootstrap confidence intervals"
+  ],
+  [
+   "peri-VAP visits",
+   "visits around ventilator-associated pneumonia"
+  ],
+  [
+   "patients without VAP",
+   "patients without ventilator-associated pneumonia"
+  ],
+  [
+   "STROBE checklist",
+   "Checklist of the Strengthening the Reporting of Observational Studies in Epidemiology statement"
+  ]
+ ],
+ "list": [
+  [
+   "Table 1S",
+   "STROBE checklist for this report"
+  ],
+  [
+   "Table 2S",
+   "Participant and specimen flow"
+  ],
+  [
+   "Table 3S",
+   "Within-visit against between-patient Bray-Curtis dissimilarity under three reference distributions"
+  ],
+  [
+   "Table 4S",
+   "Sensitivity analyses: first triplet per patient, contamination and low-biomass exclusions"
+  ],
+  [
+   "Table 5S",
+   "Aitchison distance under six treatments of zeros"
+  ],
+  [
+   "Table 6S",
+   "Exploratory: BAL bacterial load and dissimilarity, mixed-model fixed effects"
+  ],
+  [
+   "Table 7S",
+   "Exploratory: ordered beta mixed models for the bounded outcome"
+  ],
+  [
+   "Table 8S",
+   "Exploratory: concordance at peri-VAP visits against visits of patients without VAP"
+  ]
+ ],
+ "authors": "Antonio Romanelli, Silvia Mascolo"
+}
