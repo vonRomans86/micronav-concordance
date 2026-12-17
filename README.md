@@ -81,28 +81,21 @@ uv run --with openpyxl python make_dataset_xlsx.py dataset.json supplementary_da
 
 ## Release and archiving
 
-This repository is **private** while the associated manuscript is under double-anonymized
-review, because `CITATION.cff` carries the authors' names, ORCIDs and affiliation. Making it
-public before a decision would let a reviewer identify the authors, and publication cannot be
-undone: forks, caches and mirrors survive a repository being made private again.
+To archive a snapshot on Zenodo and get a DOI:
 
-On acceptance, in this order:
-
-1. Fill the remaining placeholders: the second author's affiliation in `CITATION.cff`, and the
-   manuscript title and DOI in `CITATION.cff` and in the **Associated manuscript** note above.
-2. Make the repository public (Settings -> General -> Danger Zone -> Change visibility).
-3. Sign in to <https://zenodo.org> with GitHub, open **GitHub** in the account menu, and switch
-   this repository on. Zenodo only lists public repositories, so step 2 has to come first.
-4. Create a release on GitHub (`v1.0.0`, tag `v1.0.0`). Zenodo archives the tagged snapshot and
+1. Sign in to <https://zenodo.org> with GitHub, open **GitHub** in the account menu, and switch
+   this repository on. Zenodo only lists public repositories.
+2. Create a release on GitHub (`v1.0.0`, tag `v1.0.0`). Zenodo archives the tagged snapshot and
    mints a DOI, reading the metadata from `CITATION.cff`.
-5. Add the Zenodo **concept DOI** (the one that always resolves to the newest version, not the
-   version DOI) to the article's data-availability statement and to `CITATION.cff`, then commit
+3. Add the Zenodo **concept DOI** (the one that always resolves to the newest version, not the
+   version DOI) to `CITATION.cff` and to the article's data-availability statement, then commit
    that change.
 
-Until then, the data-availability statement should say that the analysis code will be deposited
-in a public archive with a DOI on publication, and can be supplied to the editor or reviewers on
-request. Depositing the code is a condition of clause 7 of the PhysioNet data licence, which asks
-for deposition, not for deposition before peer review.
+Zenodo only archives releases created *after* the switch is turned on, so step 1 has to come
+first. Fill the second author's affiliation in `CITATION.cff` before releasing, and add the
+article's title and DOI once it is published.
+
+Depositing this code is a condition of clause 7 of the PhysioNet data licence.
 
 ## Packages
 
