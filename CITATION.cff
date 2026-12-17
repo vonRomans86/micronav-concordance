@@ -38,7 +38,7 @@ keywords:
 license: MIT
 version: 1.0.0
 date-released: "2026-12-15"
-repository-code: "[GitHub URL, to be filled in when the repository is created]"
+repository-code: "https://github.com/vonRomans86/micronav-concordance"
 references:
   - type: data
     title: >-
