@@ -15,7 +15,9 @@ authors:
   - given-names: Silvia
     family-names: Mascolo
     orcid: "https://orcid.org/0000-0003-1696-1474"
-    affiliation: "[affiliation to be completed]"
+    affiliation: >-
+      Infectious Diseases in Immunocompromised Patients and Gender
+      Medicine, AO dei Colli, Cotugno Hospital, Naples, Italy
 abstract: >-
   R pipeline for a secondary analysis of the MicroNAV cohort (PhysioNet,
   doi:10.13026/rtc6-cq72) comparing the bacterial communities of
