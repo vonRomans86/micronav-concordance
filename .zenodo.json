@@ -1,0 +1,13 @@
+{
+  "title": "Analysis code for the MicroNAV three-compartment concordance study",
+  "upload_type": "software",
+  "description": "<p>R pipeline for a secondary analysis of the MicroNAV cohort (PhysioNet, doi:10.13026/rtc6-cq72) comparing the bacterial communities of bronchoalveolar lavage, tracheal aspirate and nasal swab collected at the same visit in mechanically ventilated patients. Covers data curation, Bray-Curtis and Aitchison dissimilarity against a batch-matched between-patient reference, ordination and variance partition, dominant-genus agreement, repeated-measures Bland-Altman analysis of 16S bacterial load, BAL-referenced detection of potentially pathogenic genera, patient-level cluster bootstrap, sensitivity and exploratory analyses, and the scripts that build the figures, tables and supplementary material. The patient-level data are not included and may not be redistributed.</p>",
+  "creators": [
+    { "name": "Romanelli, Antonio", "affiliation": "Department of Anesthesia and Intensive Care, A.O.U. San Giovanni di Dio e Ruggi d'Aragona, Salerno, Italy", "orcid": "0000-0002-6895-6485" },
+    { "name": "Mascolo, Silvia", "affiliation": "Infectious Diseases in Immunocompromised Patients and Gender Medicine, AO dei Colli, Cotugno Hospital, Naples, Italy", "orcid": "0000-0003-1696-1474" }
+  ],
+  "license": "MIT",
+  "version": "1.0.1",
+  "keywords": ["respiratory microbiome", "bronchoalveolar lavage", "tracheal aspirate", "ventilator-associated pneumonia", "16S rRNA", "reproducible research"],
+  "access_right": "open"
+}
